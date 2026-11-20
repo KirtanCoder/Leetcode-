@@ -49,6 +49,7 @@ solve leetcode problems here
 | [0205-isomorphic-strings](https://github.com/KirtanCoder/Leetcode-/tree/main/0205-isomorphic-strings/) | Easy |
 | [0242-valid-anagram](https://github.com/KirtanCoder/Leetcode-/tree/main/0242-valid-anagram/) | Easy |
 | [0344-reverse-string](https://github.com/KirtanCoder/Leetcode-/tree/master/0344-reverse-string) |
+| [0412-fizz-buzz](https://github.com/KirtanCoder/Leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0424-longest-repeating-character-replacement](https://github.com/KirtanCoder/Leetcode-/tree/master/0424-longest-repeating-character-replacement) |
 | [0567-permutation-in-string](https://github.com/KirtanCoder/Leetcode-/tree/master/0567-permutation-in-string) |
 | [0678-valid-parenthesis-string](https://github.com/KirtanCoder/Leetcode-/tree/main/0678-valid-parenthesis-string/) | Medium |
@@ -154,6 +155,7 @@ solve leetcode problems here
 | [0150-evaluate-reverse-polish-notation](https://github.com/KirtanCoder/Leetcode-/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0189-rotate-array](https://github.com/KirtanCoder/Leetcode-/tree/main/0189-rotate-array/) | Medium |
 | [0268-missing-number](https://github.com/KirtanCoder/Leetcode-/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/KirtanCoder/Leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [0973-k-closest-points-to-origin](https://github.com/KirtanCoder/Leetcode-/tree/master/0973-k-closest-points-to-origin) |
 | [3550-smallest-index-with-digit-sum-equal-to-index](https://github.com/KirtanCoder/Leetcode-/tree/master/3550-smallest-index-with-digit-sum-equal-to-index) |
 ## Binary Search
@@ -374,6 +376,7 @@ solve leetcode problems here
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0067-add-binary](https://github.com/KirtanCoder/Leetcode-/tree/main/0067-add-binary/) | Easy |
+| [0412-fizz-buzz](https://github.com/KirtanCoder/Leetcode-/tree/main/0412-fizz-buzz/) | Easy |
 | [1920-build-array-from-permutation](https://github.com/KirtanCoder/Leetcode-/tree/main/1920-build-array-from-permutation/) | Easy |
 ## Divide and Conquer
 | Problem Name | Difficulty |
