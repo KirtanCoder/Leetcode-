@@ -300,6 +300,7 @@ solve leetcode problems here
 | [1068-product-sales-analysis-i](https://github.com/KirtanCoder/Leetcode-/tree/main/1068-product-sales-analysis-i/) | Easy |
 | [1378-replace-employee-id-with-the-unique-identifier](https://github.com/KirtanCoder/Leetcode-/tree/main/1378-replace-employee-id-with-the-unique-identifier/) | Easy |
 | [1683-invalid-tweets](https://github.com/KirtanCoder/Leetcode-/tree/main/1683-invalid-tweets/) | Easy |
+| [1757-recyclable-and-low-fat-products](https://github.com/KirtanCoder/Leetcode-/tree/main/1757-recyclable-and-low-fat-products/) | Easy |
 ## Dynamic Programming
 | Problem Name | Difficulty |
 | ------- | ------- |
